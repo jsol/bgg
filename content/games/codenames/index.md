@@ -9,6 +9,7 @@ categories:
 tags:
   - teams
   - deduction
+  - words
 ---
 
 [Board Game Geek](https://boardgamegeek.com/boardgame/178900)

@@ -16,7 +16,7 @@
 <meta property='og:description' content="">
 <meta property='og:url' content='http://localhost:1313/games/'>
 <meta property='og:site_name' content='Games'>
-<meta property='og:type' content='website'><meta property='og:updated_time' content=' 2026-10-28T00:02:58&#43;01:00 '/>
+<meta property='og:type' content='website'>
 <meta name="twitter:title" content="My Games Collection">
 <meta name="twitter:description" content=""><link rel="alternate" type="application/rss&#43;xml" href="http://localhost:1313/games/index.xml">
     </head>
@@ -60,6 +60,23 @@
     </header><ol class="menu" id="main-menu">
         
         
+        
+        <li >
+            <a href='/search/' >
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search games</span>
+            </a>
+        </li>
+        
         <li class="menu-bottom-section">
             <ol class="menu">
 
@@ -92,7 +109,23 @@
     <aside class="sidebar right-sidebar sticky">
         
             
-                
+                <form action="/search/" class="search-form widget" >
+        <p>
+            <label>Search</label>
+            <input name="keyword" required placeholder="Type something..." />
+        
+            <button title="Search">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+            </button>
+        </p>
+    </form>
             
         
             
@@ -124,16 +157,40 @@
                 4 Players
             </a>
         
-            <a href="/categories/2-players/">
-                2 Players
-            </a>
-        
             <a href="/categories/3-players/">
                 3 Players
             </a>
         
+            <a href="/categories/2-players/">
+                2 Players
+            </a>
+        
             <a href="/categories/5-players/">
                 5 Players
+            </a>
+        
+            <a href="/categories/6-players/">
+                6 Players
+            </a>
+        
+            <a href="/categories/7-players/">
+                7 Players
+            </a>
+        
+            <a href="/categories/8-players/">
+                8 Players
+            </a>
+        
+            <a href="/categories/9-players/">
+                9 Players
+            </a>
+        
+            <a href="/categories/10-players/">
+                10 Players
+            </a>
+        
+            <a href="/categories/solo/">
+                Solo
             </a>
         
     </div>
@@ -164,64 +221,116 @@
 
     <div class="tagCloud-tags">
         
-            <a href="/tags/4-players/">
-                4 Players
+            <a href="/tags/app/">
+                App
             </a>
         
-            <a href="/tags/3-players/">
-                3 Players
+            <a href="/tags/asymmetric/">
+                Asymmetric
             </a>
         
-            <a href="/tags/2-players/">
-                2 Players
+            <a href="/tags/auction/">
+                Auction
             </a>
         
-            <a href="/tags/worker-placement/">
-                Worker Placement
+            <a href="/tags/bluffing/">
+                Bluffing
             </a>
         
-            <a href="/tags/5-players/">
-                5 Players
+            <a href="/tags/campaign/">
+                Campaign
             </a>
         
             <a href="/tags/card-game/">
                 Card Game
             </a>
         
-            <a href="/tags/6-players/">
-                6 Players
-            </a>
-        
-            <a href="/tags/deduction/">
-                Deduction
-            </a>
-        
-            <a href="/tags/dudes-on-a-map/">
-                Dudes on a Map
-            </a>
-        
-            <a href="/tags/pub/">
-                Pub
-            </a>
-        
-            <a href="/tags/7-players/">
-                7 Players
-            </a>
-        
-            <a href="/tags/8-players/">
-                8 Players
+            <a href="/tags/closed-economy/">
+                Closed Economy
             </a>
         
             <a href="/tags/coop/">
                 Coop
             </a>
         
+            <a href="/tags/deck-building/">
+                Deck Building
+            </a>
+        
+            <a href="/tags/deduction/">
+                Deduction
+            </a>
+        
             <a href="/tags/draft/">
                 Draft
             </a>
         
+            <a href="/tags/dudes-on-a-map/">
+                Dudes on a Map
+            </a>
+        
+            <a href="/tags/dungeon-crawl/">
+                Dungeon Crawl
+            </a>
+        
+            <a href="/tags/event/">
+                Event
+            </a>
+        
             <a href="/tags/lane-battle/">
                 Lane Battle
+            </a>
+        
+            <a href="/tags/mancala/">
+                Mancala
+            </a>
+        
+            <a href="/tags/negotiation/">
+                Negotiation
+            </a>
+        
+            <a href="/tags/pub/">
+                Pub
+            </a>
+        
+            <a href="/tags/race/">
+                Race
+            </a>
+        
+            <a href="/tags/real-time/">
+                Real Time
+            </a>
+        
+            <a href="/tags/roll-and-write/">
+                Roll and Write
+            </a>
+        
+            <a href="/tags/tableau-builder/">
+                Tableau Builder
+            </a>
+        
+            <a href="/tags/teams/">
+                Teams
+            </a>
+        
+            <a href="/tags/tech-tree/">
+                Tech Tree
+            </a>
+        
+            <a href="/tags/tile-placement/">
+                Tile Placement
+            </a>
+        
+            <a href="/tags/traitor/">
+                Traitor
+            </a>
+        
+            <a href="/tags/trick-taking/">
+                Trick Taking
+            </a>
+        
+            <a href="/tags/worker-placement/">
+                Worker Placement
             </a>
         
     </div>
@@ -242,7 +351,7 @@
 
         <div class="section-card">
             <div class="section-details">
-                <h3 class="section-count">100 pages</h3>
+                <h3 class="section-count">119 pages</h3>
                 <h1 class="section-term">My Games Collection</h1>
                 
             </div>
@@ -253,13 +362,11 @@
         <section class="article-list--compact">
             
                 <article>
-    <a href="/games/inis/">
+    <a href="/games/dorfromantic/">
         <div class="article-details">
-            <h2 class="article-title">Inis</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Dorfromantic</h2></div>
         <div class="article-image">
-            <img alt="Inis" height="60" loading="lazy" src="/games/inis/cover_hu_804572293c99025c.webp" srcset="/games/inis/cover_hu_804572293c99025c.webp 1x, /games/inis/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Dorfromantic" height="60" loading="lazy" src="/games/dorfromantic/cover_hu_5235eb8f80f97b22.webp" srcset="/games/dorfromantic/cover_hu_5235eb8f80f97b22.webp 1x, /games/dorfromantic/cover_hu_7ca9b74374a6d6f7.webp 2x" width="60">
 
         </div>
         
@@ -267,13 +374,11 @@
 </article>
             
                 <article>
-    <a href="/games/irish_gauge/">
+    <a href="/games/dropolter/">
         <div class="article-details">
-            <h2 class="article-title">Irish Gauge</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">DroPolter</h2></div>
         <div class="article-image">
-            <img alt="Irish Gauge" height="60" loading="lazy" src="/games/irish_gauge/cover_hu_804572293c99025c.webp" srcset="/games/irish_gauge/cover_hu_804572293c99025c.webp 1x, /games/irish_gauge/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="DroPolter" height="60" loading="lazy" src="/games/dropolter/cover_hu_eca6efb49ea3c404.webp" srcset="/games/dropolter/cover_hu_eca6efb49ea3c404.webp 1x, /games/dropolter/cover_hu_5397ffadb3985ec7.webp 2x" width="60">
 
         </div>
         
@@ -281,13 +386,11 @@
 </article>
             
                 <article>
-    <a href="/games/isle_of_skye/">
+    <a href="/games/earthborne_rangers/">
         <div class="article-details">
-            <h2 class="article-title">Isle of Skye  176494</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Earthborne Rangers</h2></div>
         <div class="article-image">
-            <img alt="Isle of Skye  176494" height="60" loading="lazy" src="/games/isle_of_skye/cover_hu_804572293c99025c.webp" srcset="/games/isle_of_skye/cover_hu_804572293c99025c.webp 1x, /games/isle_of_skye/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Earthborne Rangers" height="60" loading="lazy" src="/games/earthborne_rangers/cover_hu_9c0c49c3b71540d8.webp" srcset="/games/earthborne_rangers/cover_hu_9c0c49c3b71540d8.webp 1x, /games/earthborne_rangers/cover_hu_7b73af647074572d.webp 2x" width="60">
 
         </div>
         
@@ -295,13 +398,11 @@
 </article>
             
                 <article>
-    <a href="/games/istanbul/">
+    <a href="/games/fast_sloths/">
         <div class="article-details">
-            <h2 class="article-title">Istanbul</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Fast Sloths</h2></div>
         <div class="article-image">
-            <img alt="Istanbul" height="60" loading="lazy" src="/games/istanbul/cover_hu_804572293c99025c.webp" srcset="/games/istanbul/cover_hu_804572293c99025c.webp 1x, /games/istanbul/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Fast Sloths" height="60" loading="lazy" src="/games/fast_sloths/cover_hu_306142aa82ea160b.webp" srcset="/games/fast_sloths/cover_hu_306142aa82ea160b.webp 1x, /games/fast_sloths/cover_hu_8ca73b0eb8a24b39.webp 2x" width="60">
 
         </div>
         
@@ -309,13 +410,11 @@
 </article>
             
                 <article>
-    <a href="/games/john_company_second_edition/">
+    <a href="/games/feed_the_kraken/">
         <div class="article-details">
-            <h2 class="article-title">John Company Second Edition</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Feed the Kraken</h2></div>
         <div class="article-image">
-            <img alt="John Company Second Edition" height="60" loading="lazy" src="/games/john_company_second_edition/cover_hu_804572293c99025c.webp" srcset="/games/john_company_second_edition/cover_hu_804572293c99025c.webp 1x, /games/john_company_second_edition/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Feed the Kraken" height="60" loading="lazy" src="/games/feed_the_kraken/cover_hu_812263c092832107.webp" srcset="/games/feed_the_kraken/cover_hu_812263c092832107.webp 1x, /games/feed_the_kraken/cover_hu_9b4d0fca121de96a.webp 2x" width="60">
 
         </div>
         
@@ -323,13 +422,11 @@
 </article>
             
                 <article>
-    <a href="/games/kinfire_council/">
+    <a href="/games/five_tribes/">
         <div class="article-details">
-            <h2 class="article-title">Kinfire Council</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Five Tribes</h2></div>
         <div class="article-image">
-            <img alt="Kinfire Council" height="60" loading="lazy" src="/games/kinfire_council/cover_hu_804572293c99025c.webp" srcset="/games/kinfire_council/cover_hu_804572293c99025c.webp 1x, /games/kinfire_council/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Five Tribes" height="60" loading="lazy" src="/games/five_tribes/cover_hu_357a9fe9a33ff092.webp" srcset="/games/five_tribes/cover_hu_357a9fe9a33ff092.webp 1x, /games/five_tribes/cover_hu_102bde3921813af3.webp 2x" width="60">
 
         </div>
         
@@ -337,13 +434,11 @@
 </article>
             
                 <article>
-    <a href="/games/kinfire_delve/">
+    <a href="/games/flamme_rouge/">
         <div class="article-details">
-            <h2 class="article-title">Kinfire Delve</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Flamme Rouge</h2></div>
         <div class="article-image">
-            <img alt="Kinfire Delve" height="60" loading="lazy" src="/games/kinfire_delve/cover_hu_804572293c99025c.webp" srcset="/games/kinfire_delve/cover_hu_804572293c99025c.webp 1x, /games/kinfire_delve/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Flamme Rouge" height="60" loading="lazy" src="/games/flamme_rouge/cover_hu_488b2aca1a2b4f92.webp" srcset="/games/flamme_rouge/cover_hu_488b2aca1a2b4f92.webp 1x, /games/flamme_rouge/cover_hu_fb0844c0d228ea9.webp 2x" width="60">
 
         </div>
         
@@ -351,13 +446,11 @@
 </article>
             
                 <article>
-    <a href="/games/love_letter/">
+    <a href="/games/for_science/">
         <div class="article-details">
-            <h2 class="article-title">Love Letter</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">For Science</h2></div>
         <div class="article-image">
-            <img alt="Love Letter" height="60" loading="lazy" src="/games/love_letter/cover_hu_804572293c99025c.webp" srcset="/games/love_letter/cover_hu_804572293c99025c.webp 1x, /games/love_letter/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="For Science" height="60" loading="lazy" src="/games/for_science/cover_hu_820a471ef9649630.webp" srcset="/games/for_science/cover_hu_820a471ef9649630.webp 1x, /games/for_science/cover_hu_90b1ab3c5ddb0584.webp 2x" width="60">
 
         </div>
         
@@ -365,13 +458,11 @@
 </article>
             
                 <article>
-    <a href="/games/machi_koro/">
+    <a href="/games/forest_shuffle/">
         <div class="article-details">
-            <h2 class="article-title">Machi Koro</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Forest Shuffle</h2></div>
         <div class="article-image">
-            <img alt="Machi Koro" height="60" loading="lazy" src="/games/machi_koro/cover_hu_804572293c99025c.webp" srcset="/games/machi_koro/cover_hu_804572293c99025c.webp 1x, /games/machi_koro/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Forest Shuffle" height="60" loading="lazy" src="/games/forest_shuffle/cover_hu_160c470749454d34.webp" srcset="/games/forest_shuffle/cover_hu_160c470749454d34.webp 1x, /games/forest_shuffle/cover_hu_aa47841daf33754a.webp 2x" width="60">
 
         </div>
         
@@ -379,13 +470,11 @@
 </article>
             
                 <article>
-    <a href="/games/magic_maze/">
+    <a href="/games/fort/">
         <div class="article-details">
-            <h2 class="article-title">Magic Maze</h2>
-                <footer class="article-meta"><time datetime="2026-10-28T00:02:58&#43;01:00">Wednesday, October 28, 2026</time>
-                </footer></div>
+            <h2 class="article-title">Fort</h2></div>
         <div class="article-image">
-            <img alt="Magic Maze" height="60" loading="lazy" src="/games/magic_maze/cover_hu_804572293c99025c.webp" srcset="/games/magic_maze/cover_hu_804572293c99025c.webp 1x, /games/magic_maze/cover_hu_6fe898ff72ea4640.webp 2x" width="60">
+            <img alt="Fort" height="60" loading="lazy" src="/games/fort/cover_hu_ade7f6f075cb4016.webp" srcset="/games/fort/cover_hu_ade7f6f075cb4016.webp 1x, /games/fort/cover_hu_80733b3db1724e13.webp 2x" width="60">
 
         </div>
         
@@ -397,7 +486,7 @@
         class="pagination"
         role="navigation"
         aria-label="pagination"
-        data-total="10"
+        data-total="12"
         data-first-url="/games/"
         data-format-url="/games/page/2/"><a
             class="page-link "href="/games/page/3/"
@@ -430,8 +519,8 @@
                 aria-label="Jump to page">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-dots"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg>
             </button><a
-            class="page-link "href="/games/page/10/"aria-label="Page 10">
-            10
+            class="page-link "href="/games/page/12/"aria-label="Page 12">
+            12
         </a><a
             class="page-link "href="/games/page/5/"
                 aria-label="Next page">
@@ -445,14 +534,14 @@
                 <label id="pagination-jump-title" class="title" for="pagination-jump-input">
                     Jump to page
                 </label>
-                <span class="subtitle">(1 - 10)</span>
+                <span class="subtitle">(1 - 12)</span>
             </header>
             <div class="pagination-jump-input-group">
                 <input
                     type="number"
                     id="pagination-jump-input"
                     min="1"
-                    max="10"
+                    max="12"
                     autofocus
                     autocomplete="off"
                     required>
