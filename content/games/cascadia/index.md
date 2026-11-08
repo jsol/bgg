@@ -1,7 +1,7 @@
 ---
 draft: false
 title: 'Cascadia'
-image: cover.jpg
+image: cover.webp
 categories:
   - 2 players
   - 3 players
