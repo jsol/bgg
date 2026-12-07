@@ -1,0 +1,15 @@
+# Builds the site on every push to main and on tags; tags also publish it to
+# the Garage bucket. The steps live in https://github.com/jsol/deb-tools.
+name: site
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["[0-9]*", "v[0-9]*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  site:
+    uses: jsol/deb-tools/.github/workflows/hugo.yml@v1
+    secrets: inherit
